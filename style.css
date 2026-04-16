@@ -1,0 +1,58 @@
+/* Bước 3: Định dạng cho toàn bộ nội dung (thẻ nội dung) */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 110%; /* Giữ mức tương đương với 150% bạn đã có hoặc điều chỉnh tùy ý */
+    color: #333333;
+    margin: 0;
+    padding: 0;
+}
+
+/* Bước 4: Thay đổi màu nền cho thẻ tiêu đề (thẻ tiêu đề) */
+header {
+    background-color: #2c3e50; /* Màu xanh đen sang trọng */
+    color: #ffffff;
+    padding: 20px;
+}
+
+/* Bước 5: Thay đổi màu nền cho thẻ nav (thẻ nav) */
+nav {
+    background-color: #34495e; /* Màu xanh nhạt hơn header một chút */
+    padding: 10px;
+}
+
+/* Bước 6: Thay đổi màu nền và kích thước phông cho phần chính (thẻ chính) */
+main {
+    background-color: #f9f9f9; /* Màu nền xám cực nhẹ để nổi bật nội dung */
+    font-size: 1.1rem;
+    padding: 30px;
+    min-height: 400px;
+}
+
+/* Bước 7: Thay đổi màu nền cho thẻ chân trang (thẻ chân trang) */
+footer {
+    background-color: #222222; /* Màu đen */
+    color: #aaaaaa;
+    text-align: center;
+    padding: 15px;
+}
+
+/* Bước 8: Chỉnh hiển thị hàng ngang và chiều rộng cho các mục danh sách (thẻ li) */
+li {
+    display: inline-block; /* Quan trọng nhất: giúp menu nằm ngang */
+    width: 180px;         /* Độ rộng vừa đủ cho các mục menu */
+    text-align: center;
+    list-style-type: none; /* Bỏ dấu chấm đầu dòng của danh sách */
+}
+
+/* Bước 9: Định dạng cho thẻ h1 (thẻ h1) */
+h1 {
+    text-align: center;    /* Căn giữa */
+    font-family: 'Georgia', serif; /* Họ phông chữ khác biệt */
+    color: #e67e22;       /* Màu cam nổi bật */
+}
+
+/* Bước 10: Thay đổi chiều cao dòng cho các đoạn văn (thẻ p) */
+p {
+    line-height: 1.8;      /* Giúp văn bản thoáng và dễ đọc hơn */
+    margin-bottom: 20px;
+}
